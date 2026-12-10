@@ -291,3 +291,16 @@ button:focus-visible,
 summary:focus-visible {
     outline-color: var(--accent-bright);
 }
+
+/* NAVIX showcase modal */
+#showcase-dialog{width:min(90vw,1200px,calc((100dvh - 120px)*16/9 + 24px));max-width:95vw;max-height:95dvh;padding:12px;border:0;border-radius:12px;background:#171717;color:#fff;overflow:auto;box-shadow:0 20px 80px #0008}
+#showcase-dialog::backdrop{background:rgba(0,0,0,.82)}
+.showcase-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+#showcase-title{font-size:clamp(14px,2vw,20px);color:#fff;margin:0}
+#showcase-close{background:#333;color:#fff;border:0;border-radius:6px;font-size:28px;line-height:1;width:40px;height:40px;cursor:pointer;flex-shrink:0}
+#showcase-close:hover{background:var(--primary,#EA580C)}
+#showcase-player{aspect-ratio:16/9;background:#000;width:100%}
+#showcase-player iframe{display:block;width:100%;height:100%;border:0}
+.showcase-fallback{display:inline-block;color:#fff;font-size:13px;margin-top:8px}
+.showcase-fallback:hover{color:#ffb47c}
+body.showcase-open{overflow:hidden}

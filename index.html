@@ -227,7 +227,7 @@
         </p>
         <div class="project panel">
           <div class="video">
-            <a aria-label="Watch the NAVIX final showcase on YouTube" href="https://youtu.be/WFaSiIsQIlc" rel="noopener" target="_blank">
+            <a id="showcase-trigger" aria-label="Watch the NAVIX final showcase" aria-haspopup="dialog" href="https://youtu.be/WFaSiIsQIlc" rel="noopener" target="_blank">
               <img alt="NAVIX-AGV showcase cover — simulation illustration" src="assets/navix.webp"/>
               <span class="play">
                 ▶ Watch showcase
@@ -512,6 +512,14 @@
         Back to top ↑
       </a>
     </footer>
+    <dialog id="showcase-dialog" aria-labelledby="showcase-title">
+      <div class="showcase-toolbar">
+        <h2 id="showcase-title">NAVIX-AGV — Final showcase</h2>
+        <button type="button" id="showcase-close" aria-label="Close showcase" autofocus>×</button>
+      </div>
+      <div id="showcase-player"></div>
+      <a class="showcase-fallback" href="https://youtu.be/WFaSiIsQIlc" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+    </dialog>
     <script src="script.js">
     </script>
   </body>
