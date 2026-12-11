@@ -11,7 +11,7 @@ showcaseTrigger.addEventListener('click', (event) => {
   event.preventDefault();
   if (showcaseDialog.open) return;
   const player = document.createElement('iframe');
-  player.src = 'https://www.youtube.com/embed/WFaSiIsQIlc?autoplay=1&rel=0';
+  player.src = 'https://www.youtube.com/embed/ZbTuEHUnRDE?autoplay=1&rel=0';
   player.title = 'NAVIX-AGV final showcase';
   player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
   player.allowFullscreen = true;
