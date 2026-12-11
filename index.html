@@ -124,50 +124,66 @@
           <div class="grid two">
             <div>
               <h4>
-                Requirements &amp; integration
+                Requirements engineering
               </h4>
               <p>
-                Software requirements analysis using DOORS for Audi passenger car projects; AUTOSAR RTE integration and component integration testing.
+                Analysed software requirements for Audi passenger car projects using DOORS, translating system-level requirements into functional and non-functional software specifications.
               </p>
             </div>
             <div>
               <h4>
-                Steering control &amp; calibration
+                AUTOSAR integration
               </h4>
               <p>
-                Reusable end-stop calibration for EPS and steer-by-wire, and variable steering ratio robustness during invalid or recovering sensor inputs.
+                Performed AUTOSAR RTE integration and integration testing of steering application software components, identifying and resolving defects to improve system stability.
               </p>
             </div>
             <div>
               <h4>
-                Fault handling
+                Steering calibration — TESP
               </h4>
               <p>
-                Sensor intrusion response and torque sensor fallback enhancements, including cross-component interface integration.
+                Developed reusable Teach Endstop Position (TESP) calibration for electric power steering (EPS) and steer-by-wire systems. Separated end-stop learning from data storage, enabling production equipment to learn and retain the left and right mechanical travel limits of the steering rack.
               </p>
             </div>
             <div>
               <h4>
-                Verification &amp; performance
+                Steering control robustness — VSR
               </h4>
               <p>
-                MIL/SIL and unit-level testing, automated build verification using CANoe and CANape, and runtime and CPU load analysis using GLIVA.
+                Improved Variable Steering Ratio (VSR) behaviour during invalid or recovering vehicle-speed and steering-angle signals, preventing transient steering-angle jumps and restoring predictable steering response when inputs recover.
               </p>
             </div>
             <div>
               <h4>
-                End-to-end feature development
+                Sensor intrusion response
               </h4>
               <p>
-                Model-based implementation and software integration within ASPICE, from functional and non-functional requirements through unit-level verification and deployment support.
+                Implemented a response in the Smart Cruise Interface (SCI) using integrity alerts from Detect Intrusion on Sensor Communication (DISC). Steering intervention is cancelled and faded out on both channels when either channel detects tampering.
               </p>
             </div>
             <div>
               <h4>
-                Development process
+                Torque sensor fallback
               </h4>
               <p>
-                ASPICE, V-model and Agile development practices, with automated build verification supporting CI/CD quality gates.
+                Implemented and validated Torque Sensor Fallback enhancements for torsion bar sensor failure scenarios, integrating SmartCruise interfaces across software components for Volkswagen.
+              </p>
+            </div>
+            <div>
+              <h4>
+                Software verification
+              </h4>
+              <p>
+                Applied ISTQB-based unit testing, functional testing and test automation concepts within model-based development. Executed Model-in-the-Loop (MIL) and Software-in-the-Loop (SIL) testing of steering functionalities using MATLAB and BTC.
+              </p>
+            </div>
+            <div>
+              <h4>
+                Performance &amp; development process
+              </h4>
+              <p>
+                Monitored and optimised runtime and CPU load metrics using GLIVA. Executed automated Build Verification Tests (BVT) using CANoe and CANape to support CI/CD quality gates. Worked within ASPICE, V-model and Agile development practices, from requirements and model-based implementation through integration and verification.
               </p>
             </div>
           </div>
@@ -228,7 +244,7 @@
         <div class="project panel">
           <div class="video">
             <a id="showcase-trigger" aria-label="Watch the NAVIX final showcase" aria-haspopup="dialog" href="https://youtu.be/WFaSiIsQIlc" rel="noopener" target="_blank">
-              <img alt="NAVIX-AGV showcase cover — simulation illustration" src="assets/navix.webp"/>
+              <img alt="NAVIX-AGV engineering showcase" src="assets/NAVIX%20AGV%20Engineering%20Showcase.png"/>
               <span class="play">
                 ▶ Watch showcase
               </span>
